@@ -1,0 +1,6 @@
+ORD-001 | Sari Penyewa | status: Sudah Dikembalikan | qty 2 | sewa Rp320.000 | ongkos Rp45.000
+  - barang #1 Sepeda Plastik | 4 pekan | Rp80.000 | Sudah Dikembalikan
+  - barang #2 Gendongan Bayi | 8 pekan | Rp240.000 | Sudah Dikembalikan
+ORD-002 | Sari Penyewa | status: Sudah Dikembalikan | qty 2 | sewa Rp115.000 | ongkos Rp20.000
+  - barang #1 Sepeda Plastik | 2 pekan | Rp40.000 | Sudah Dikembalikan
+  - barang #3 Rumah Kayu Mini | 3 pekan | Rp75.000 | Sudah Dikembalikan

@@ -1,0 +1,2 @@
+[2026-11-27T19:43:48] Andi Admin: Barang #1 (Sepeda Plastik) sedang tidak tersedia. Mau dibatalkan atau ditunggu?
+[2026-11-27T19:44:21] Sari Penyewa: Saya mau menunggu barang #1, terima kasih.
