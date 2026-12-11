@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/D:/SEMESTER%203/Pemrograman%20Berorientasi%20Objek/Week%2014/Praktikum/SESI%202/PBO_W14S02_DAO/src/model/Barang.java</file>
+            <file>file:/D:/SEMESTER%203/Pemrograman%20Berorientasi%20Objek/Week%2014/Praktikum/SESI%202/PBO_W14S02_DAO/src/service/BarangService.java</file>
+            <file>file:/D:/SEMESTER%203/Pemrograman%20Berorientasi%20Objek/Week%2014/Praktikum/SESI%202/PBO_W14S02_DAO/src/dao/BarangDao.java</file>
+            <file>file:/D:/SEMESTER%203/Pemrograman%20Berorientasi%20Objek/Week%2014/Praktikum/SESI%202/PBO_W14S02_DAO/test/service/BarangServiceTest.java</file>
+            <file>file:/D:/SEMESTER%203/Pemrograman%20Berorientasi%20Objek/Week%2014/Praktikum/SESI%202/PBO_W14S02_DAO/src/jdbc/koneksiPostgres.java</file>
+            <file>file:/D:/SEMESTER%203/Pemrograman%20Berorientasi%20Objek/Week%2014/Praktikum/SESI%202/PBO_W14S02_DAO/src/model/DataAksesException.java</file>
+            <file>file:/D:/SEMESTER%203/Pemrograman%20Berorientasi%20Objek/Week%2014/Praktikum/SESI%202/PBO_W14S02_DAO/src/dao/BarangDaoMemori.java</file>
+            <file>file:/D:/SEMESTER%203/Pemrograman%20Berorientasi%20Objek/Week%2014/Praktikum/SESI%202/PBO_W14S02_DAO/test/dao/BarangDaoJdbcTest.java</file>
+            <file>file:/D:/SEMESTER%203/Pemrograman%20Berorientasi%20Objek/Week%2014/Praktikum/SESI%202/PBO_W14S02_DAO/src/dao/BarangDaoJdbc.java</file>
+            <file>file:/D:/SEMESTER%203/Pemrograman%20Berorientasi%20Objek/Week%2014/Praktikum/SESI%202/PBO_W14S02_DAO/src/app/Main.java</file>
+            <file>file:/D:/SEMESTER%203/Pemrograman%20Berorientasi%20Objek/Week%2014/Praktikum/SESI%202/PBO_W14S02_DAO/src/model/BarangSudahAdaException.java</file>
+        </group>
+    </open-files>
+</project-private>
